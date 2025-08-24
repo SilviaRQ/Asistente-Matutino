@@ -21,3 +21,13 @@ Todo esto llega automáticamente a tu Telegram gracias a un workflow en n8n.
 - `/docs`: capturas de pantalla y diagramas del flujo.
 - `README.md`: documentación del proyecto.
 
+## 📌 Estado del proyecto
+🚧 En construcción. El asistente básico funciona, pero se irán sumando nuevas fuentes y funcionalidades.  
+
+## 💡 Posibles mejoras a futuro
+- [ ] Incluir agenda de Google Calendar en el resumen diario.  
+- [ ] Personalizar el horario de envío según el usuario.  
+- [ ] Añadir recordatorios de hábitos (ejemplo: tomar agua, ejercicio).  
+- [ ] Mejorar la presentación del mensaje en Telegram con emojis y formato Markdown.  
+- [ ] Integrar más fuentes de información (ejemplo: precios del dólar, bolsa, tráfico). 
+
